@@ -2,6 +2,9 @@
 
 A lightweight, zero-dependency interactive CLI task manager built with Node.js. It persists tasks to a local JSON file (`db.json`) and exposes an HTTP server that serves the current task list as JSON.
 
+- **Project URL:** https://roadmap.sh/projects/task-tracker
+- **Repository:** https://github.com/abhisheek227/cli-task-manager
+
 ## Features
 
 - Interactive command-line prompt (`server> `) for managing tasks
@@ -17,10 +20,11 @@ A lightweight, zero-dependency interactive CLI task manager built with Node.js. 
 
 ## Getting Started
 
-1. Clone or navigate to the project directory:
+1. Clone the repository and navigate to the project directory:
 
    ```bash
-   cd task-manager/nodejs
+   git clone https://github.com/abhisheek227/cli-task-manager.git
+   cd cli-task-manager
    ```
 
 2. Ensure `db.json` exists in the project root (initialized with `[]` if starting fresh).
